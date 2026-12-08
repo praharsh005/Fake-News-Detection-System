@@ -1,4 +1,6 @@
 # 📰 Fake News Detection System
+  •Python •Machine Learning •NLP
+
 
 This project is a Machine Learning application that detects whether a news article is **REAL** or **FAKE**. It uses Natural Language Processing (NLP) techniques and a **Logistic Regression** model.
 
